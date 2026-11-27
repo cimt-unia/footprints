@@ -6,7 +6,7 @@
 	let openState = $state(false);
 </script>
 
-<AppBar>
+<AppBar classes="sticky top-0 z-10">
 	{#snippet lead()}{/snippet}
 	<h2 class="h2">Footprints experiment Setup</h2>
 	{#snippet trail()}
